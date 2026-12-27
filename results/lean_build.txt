@@ -1,0 +1,86 @@
+=== LEAN VERSION ===
+Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+=== LAKE CLEAN BUILD ===
+✔ [2/12] Built Pitchfork.TailBound (1.1s)
+✔ [4/12] Built Pitchfork.GhostSplit (536ms)
+✔ [6/12] Built Pitchfork.Bifurcation (536ms)
+✔ [8/12] Built Pitchfork.Algebra (15s)
+✔ [10/12] Built Pitchfork (364ms)
+Build completed successfully (12 jobs).
+=== LEANCHECKER ===
+leanchecker Pitchfork.Algebra: PASS (exit 0)
+leanchecker Pitchfork.TailBound: PASS (exit 0)
+leanchecker Pitchfork.GhostSplit: PASS (exit 0)
+leanchecker Pitchfork.Bifurcation: PASS (exit 0)
+leanchecker Pitchfork: PASS (exit 0)
+LEANCHECKER_EXIT=0
+=== AXIOM AUDIT (ALL 68/68 PUBLIC THEOREMS; 43/68 ZERO-AXIOM) ===
+'Pitchfork.twoT_skew' depends on axioms: [propext]
+'Pitchfork.twoR_skew' depends on axioms: [propext]
+'Pitchfork.comm_twoT_01' depends on axioms: [propext]
+'Pitchfork.comm_twoT_12' depends on axioms: [propext]
+'Pitchfork.comm_twoT_20' depends on axioms: [propext]
+'Pitchfork.comm_twoR_01' depends on axioms: [propext]
+'Pitchfork.comm_twoR_12' depends on axioms: [propext]
+'Pitchfork.comm_twoR_20' depends on axioms: [propext]
+'Pitchfork.comm_twoT_twoR' depends on axioms: [propext]
+'Pitchfork.higgs_gf_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Pitchfork.custodial_vac_cancel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Pitchfork.custodial_cov_deriv_vac' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Pitchfork.higgs_Tperp_sq_eq_half' depends on axioms: [propext]
+'Pitchfork.gauge_Tperp_le_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Pitchfork.gauge_Tperp_attains_two' does not depend on any axioms
+'Pitchfork.block_dims_sum' does not depend on any axioms
+'Pitchfork.max_block_dim_le_seven' depends on axioms: [propext]
+'Pitchfork.minL_casimir_ge_12' depends on axioms: [propext, Quot.sound]
+'Pitchfork.Q_k0e_exact' does not depend on any axioms
+'Pitchfork.Q_k0o_exact' does not depend on any axioms
+'Pitchfork.Q_k1e_exact' does not depend on any axioms
+'Pitchfork.Q_k1o_exact' does not depend on any axioms
+'Pitchfork.Q_k2e_exact' does not depend on any axioms
+'Pitchfork.translation_zero_mode_components' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Pitchfork.tail_margin_K5_int' does not depend on any axioms
+'Pitchfork.OrderedRing.add_zero' does not depend on any axioms
+'Pitchfork.OrderedRing.mul_one' does not depend on any axioms
+'Pitchfork.OrderedRing.right_distrib' does not depend on any axioms
+'Pitchfork.OrderedRing.mul_zero' does not depend on any axioms
+'Pitchfork.OrderedRing.zero_mul' does not depend on any axioms
+'Pitchfork.OrderedRing.neg_mul' does not depend on any axioms
+'Pitchfork.OrderedRing.mul_neg' does not depend on any axioms
+'Pitchfork.OrderedRing.neg_neg' does not depend on any axioms
+'Pitchfork.OrderedRing.neg_mul_neg' does not depend on any axioms
+'Pitchfork.OrderedRing.neg_add' does not depend on any axioms
+'Pitchfork.OrderedRing.add_le_add_right' does not depend on any axioms
+'Pitchfork.OrderedRing.add_le_add' does not depend on any axioms
+'Pitchfork.OrderedRing.add_lt_add_right' does not depend on any axioms
+'Pitchfork.OrderedRing.sub_nonneg_of_le' does not depend on any axioms
+'Pitchfork.OrderedRing.sub_pos_of_lt' does not depend on any axioms
+'Pitchfork.OrderedRing.le_of_sub_nonneg' does not depend on any axioms
+'Pitchfork.OrderedRing.lt_of_sub_pos' does not depend on any axioms
+'Pitchfork.OrderedRing.mul_le_mul_of_nonneg_left' does not depend on any axioms
+'Pitchfork.OrderedRing.mul_lt_mul_of_pos_left' does not depend on any axioms
+'Pitchfork.OrderedRing.sq_nonneg' does not depend on any axioms
+'Pitchfork.OrderedRing.sq_le_sq' does not depend on any axioms
+'Pitchfork.OrderedRing.sq_lt_sq' does not depend on any axioms
+'Pitchfork.OrderedRing.lt_of_sq_lt_sq' does not depend on any axioms
+'Pitchfork.OrderedRing.le_of_sq_le_sq' does not depend on any axioms
+'Pitchfork.OrderedRing.ofNat_add' depends on axioms: [propext]
+'Pitchfork.OrderedRing.ofNat_mul' depends on axioms: [propext]
+'Pitchfork.OrderedRing.ofNat_nonneg' does not depend on any axioms
+'Pitchfork.OrderedRing.ofNat_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Pitchfork.OrderedRing.ofNat_lt_ofNat' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Pitchfork.OrderedRing.tail_threshold_all_K_ge_5' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Pitchfork.OrderedRing.reverse_triangle_quad' does not depend on any axioms
+'Pitchfork.GhostSplitData.Qgf_on_phys' does not depend on any axioms
+'Pitchfork.GhostSplitData.Qgf_pi_p' does not depend on any axioms
+'Pitchfork.GhostSplitData.kernel_eq_phys' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Pitchfork.GhostSplitData.neg_mode_projects_neg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Pitchfork.GhostSplitData.neg_subspace_injective' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Pitchfork.unique_zero_of_strict_decreasing' does not depend on any axioms
+'Pitchfork.ResidualSandwichData.eHe_nonneg' does not depend on any axioms
+'Pitchfork.ResidualSandwichData.upper_bound' does not depend on any axioms
+'Pitchfork.ResidualSandwichData.delta_eHe_le_rr' does not depend on any axioms
+'Pitchfork.ResidualSandwichData.lower_bound' does not depend on any axioms
+'Pitchfork.ResidualSandwichData.supercritical_E4_pos' does not depend on any axioms
+'Pitchfork.c1_margin_int' does not depend on any axioms
+LEAN AXIOM AUDIT PASS (68/68 public theorems audited, 43/68 zero-axiom, standard axioms only)

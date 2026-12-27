@@ -1,0 +1,5 @@
+C99 replay parity summary (full archived record in results/parity_audit.txt):
+FMA=0 hwsqrt=0 x87=0 libm=0
+PARITY_OK: -O0 == -O2 byte-identical (--points), SHA-256 a7303ed0c3d7af1f1009815fb29a1302eb5040965bb5f6e3db0b3903ad6de647
+PARITY_OK: -O0 == -O2 byte-identical (--sabotage), SHA-256 372851c1dc05fb7df4892ef85b8d458dafd15f751e86b1703b3bc0c629d0f161
+PARITY_OK: -O0 == -O2 byte-identical (--slabs 1000 0 1000), SHA-256 d7efa02f32d5bc0c6e0b2f8b51908b465f0ec0dfb9b065d84348e9b4e6a9c1df

@@ -1,0 +1,13 @@
+=== NEGATIVE-CONTROL SABOTAGE TESTS (ALL 10 MUST REJECT WITH REASON & g_bad=0) ===
+  [S1] c1 < 3.50 (false): status=CERT_ERR_C1_LDL g_bad=0 expected=CERT_ERR_C1_LDL ok=1
+  [S2] pointwise K=0 even (false): status=CERT_ERR_PT_LDL g_bad=0 expected=CERT_ERR_PT_LDL ok=1
+  [S3] K=0 even 0-crossings at +0.5 mW^2 (false): status=CERT_ERR_RIC_STEP_S g_bad=0 expected=CERT_ERR_RIC_STEP_S ok=1
+  [S4] K=0 even 1-crossing at +0.5 mW^2 (false): status=CERT_ERR_RIC_STEP_S g_bad=0 expected=CERT_ERR_RIC_STEP_S ok=1
+  [S5] mu_1(12.0) < 0 via Robin (false): status=CERT_ERR_ROBIN g_bad=0 expected=CERT_ERR_ROBIN ok=1
+  [S6] mu_1(12.1) > 0 via Robin (false): status=CERT_ERR_RIC_STEP_S g_bad=0 expected=CERT_ERR_RIC_STEP_S ok=1
+  [S7] E4 > 0 with weakened H_+ gap 0.05 mW^2 (false): status=CERT_ERR_E4 g_bad=0 expected=CERT_ERR_E4 ok=1
+  [S8] K=1 even 1-crossing at -0.10 mW^2 (false): status=CERT_ERR_RIC_SWITCH_INERTIA g_bad=0 expected=CERT_ERR_RIC_SWITCH_INERTIA ok=1
+  [S9] K=1 odd 0-crossings at +0.50 mW^2 (false): status=CERT_ERR_RIC_STEP_S g_bad=0 expected=CERT_ERR_RIC_STEP_S ok=1
+  [S10] K=0 odd 0-crossings at +1.20 mW^2 (false): status=CERT_ERR_TAIL_INF_POT g_bad=0 expected=CERT_ERR_TAIL_INF_POT ok=1
+SABOTAGE SUMMARY: 10 / 10 rejected with exact expected reason and g_bad=0 (required: 10 / 10)
+SELFTEST_PASS: unsabotaged positive control passed; 10/10 sabotaged mutants rejected with exact expected reason and g_bad=0

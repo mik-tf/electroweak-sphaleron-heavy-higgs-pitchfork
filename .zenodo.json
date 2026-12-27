@@ -1,0 +1,34 @@
+{
+  "title": "Certified Supercritical Pitchfork Bifurcation and Full Three-Dimensional Morse Index Transition of the Heavy-Higgs Electroweak Sphaleron",
+  "version": "1.0",
+  "upload_type": "publication",
+  "publication_type": "preprint",
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/mik-tf/electroweak-sphaleron-heavy-higgs-pitchfork",
+      "relation": "isSupplementedBy",
+      "scheme": "url"
+    }
+  ],
+  "description": "<p>We prove that in static three-dimensional SU(2)-Higgs theory at zero Weinberg mixing angle, across the heavy-Higgs mass-ratio continuum rho = m_H / m_W in [12.0, 12.1], there exists a continuous smooth family of Klinkhamer-Manton hedgehog sphalerons on R^3 certified without gaps by 1000 exact rational slabs inside 60-dimensional Krawczyk shooting boxes linked by 999 common-endpoint continuations. Uniformly on [12.0, 12.1], all high grand-spin sectors K &gt;= 5 are strictly positive (c_1(rho) &lt;= 3.63412 &lt; 57/4 - 4*sqrt(6)), all six intermediate blocks K in {2, 3, 4} satisfy Hardy-shifted LDL^T positivity, K = 0 odd satisfies H_+ &gt;= 0.90 m_W^2 I, and K = 1 carries the exact six-dimensional translation and custodial symmetry kernel with spectral gap &gt;= 0.50 m_W^2. In the K = 0 even parity-breaking sector, an isolated simple second eigenvalue mu_1(rho) crosses zero strictly transversely at a unique critical ratio rho_* in [1203048/100000, 1203051/100000] = [12.03048, 12.03051] (Hellmann-Feynman slope &lt;= -0.203155 on [12.0297, 12.0313] and in [-0.375762, -0.260958] on the crossing window), changing the full 3D physical Morse index sharply from 1 on [12.0, rho_*] to 2 on (rho_*, 12.1]. A Z_2-equivariant Lyapunov-Schmidt reduction combined with a coercive Hilbert-space residual sandwich certifies the quartic normal-form energy coefficient E_{4,total} = E_{4,direct} + E_{4,corr} in [0.211468, 0.439028] &gt; 0, proving that the bifurcation at rho_* is strictly supercritical and spawns a local Z_2-conjugate pair of lower-energy, physical Morse-index-1 bisphalerons for rho &gt; rho_*. The proof combines analytic spectral and bifurcation bridges, exact zero-residual SymPy symbolic verification, a standalone zero-libm strict-C99 MXCSR directed-rounding certifier verified bit-identically across -O0, -O2, and UBSan with zero FMA instructions and 10/10 sabotage rejections, an independent 28-digit Arb Chebyshev cross-check, and a standalone Lean 4.36.0 algebraic kernel.</p>",
+  "creators": [
+    {
+      "name": "Perreault, Michaël",
+      "orcid": "0009-0003-0017-7658",
+      "affiliation": "Independent researcher"
+    }
+  ],
+  "license": "cc-by-4.0",
+  "keywords": [
+    "electroweak sphaleron",
+    "bisphaleron",
+    "pitchfork bifurcation",
+    "Morse index",
+    "Lyapunov-Schmidt reduction",
+    "SU(2)-Higgs theory",
+    "computer-assisted proof",
+    "interval arithmetic",
+    "Lean 4"
+  ],
+  "language": "eng"
+}

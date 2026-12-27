@@ -1,0 +1,19 @@
+[PASS] Exact symbolic SU(2)_L x SU(2)_R Lie algebra, full Clifford anticommutators, and spec(tT_perp^2) = {2^3, 1^6, (1/2)^4} verified.
+[PASS] Exact 3D Cartesian hedgehog Euler-Lagrange identities and Coulomb gauge verified.
+[PASS] Exact eps^2 quadratic density + (1/2)r^2|G_sph(u)|^2 matches H_{K=0,even} parsed from code/sph_blocks.h (0 residual; confirms Eq. (16) on ker G_sph)!
+[PASS] Exact 5-component SO(3)_diag bisphaleron energy expansion verified directly against code/sph_blocks.h and code/sph_pitchfork.h (E0, Z_2 parity eps^1=eps^3=0, G_sph(H_+)=0, full 2x2 H_+, parsed E4_direct, and parsed eval_f2_interior ALL 0 residual)!
+[PASS] Exact symbolic helicity basis U verified.
+[PASS] K=0: all 20 C-source matrices in code/sph_blocks.h verified identically.
+[PASS] K=1: all 20 C-source matrices in code/sph_blocks.h verified identically.
+[PASS] symbolic K>=2: all 20 C-source matrices in code/sph_blocks.h verified identically.
+[PASS] K=2: all 20 C-source matrices in code/sph_blocks.h verified identically.
+[PASS] K=3: all 20 C-source matrices in code/sph_blocks.h verified identically.
+[PASS] K=4: all 20 C-source matrices in code/sph_blocks.h verified identically.
+[PASS] K=5: all 20 C-source matrices in code/sph_blocks.h verified identically.
+[PASS] Total exact symbolic matrix identities proved: 140 / 140.
+[PASS] Q_(K=0,even): Q^T Q = I_3, Q^T C_0(1) Q = diag([0, 0, 6]).
+[PASS] Q_(K=0,odd): Q^T Q = I_2, Q^T C_0(1) Q = diag([2, 2]).
+[PASS] Q_(K=1,even): Q^T Q = I_6, Q^T C_1(1) Q = diag([2, 2, 2, 2, 2, 12]).
+[PASS] Q_(K=1,odd): Q^T Q = I_5, Q^T C_1(1) Q = diag([0, 0, 6, 6, 6]).
+[PASS] Q_(K=2,even): Q^T Q = I_7, Q^T C_2(1) Q = diag([0, 6, 6, 6, 6, 6, 20]).
+=== ALL EXACT SYMBOLIC IDENTITIES VERIFIED (ZERO RESIDUAL) ===

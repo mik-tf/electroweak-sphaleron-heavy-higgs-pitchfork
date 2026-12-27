@@ -1,0 +1,37 @@
+=== 1. DISASSEMBLY AND LIBM AUDIT (x86-64 Linux) ===
+code/sph_cert_O0: FMA=0 hwsqrt=0 x87=0 ldd_libm=0 libm_undef_syms=0
+code/sph_cert_O2: FMA=0 hwsqrt=0 x87=0 ldd_libm=0 libm_undef_syms=0
+code/sph_cert_ubsan: FMA=0 hwsqrt=0 x87=0 ldd_libm=1 libm_undef_syms=0
+(Note: ldd_libm=1 on sph_cert_ubsan is transitive via libubsan.so; the binary has 0 undefined libm symbols and triggered 0 UBSan runtime alerts.)
+
+=== 2. 3-WAY BYTE-IDENTICAL PARITY: --points (-O0 == -O2 == UBSan) ===
+a7303ed0c3d7af1f1009815fb29a1302eb5040965bb5f6e3db0b3903ad6de647  points_O0.txt (-O0)
+a7303ed0c3d7af1f1009815fb29a1302eb5040965bb5f6e3db0b3903ad6de647  points_O2.txt (-O2)
+a7303ed0c3d7af1f1009815fb29a1302eb5040965bb5f6e3db0b3903ad6de647  points_ubsan.txt (UBSan)
+POINTS_3WAY_PARITY=PASS
+
+=== 3. 3-WAY BYTE-IDENTICAL PARITY: --sabotage (-O0 == -O2 == UBSan) ===
+372851c1dc05fb7df4892ef85b8d458dafd15f751e86b1703b3bc0c629d0f161  sabotage_O0.txt (-O0)
+372851c1dc05fb7df4892ef85b8d458dafd15f751e86b1703b3bc0c629d0f161  sabotage_O2.txt (-O2)
+372851c1dc05fb7df4892ef85b8d458dafd15f751e86b1703b3bc0c629d0f161  sabotage_ubsan.txt (UBSan)
+SABOTAGE_3WAY_PARITY=PASS
+
+=== 4. FULL 1000-SLAB 20-SHARD 3-WAY PARITY + 60D SEAM AUDIT (-O0 == -O2 == UBSan) ===
+diff -rq out_r3/shards_O0 out_r3/shards_O2: 0 differences across all 20 overlapping shard files (--dump-60d).
+diff -rq out_r3/shards_O2 out_r3/shards_ubsan: 0 differences across all 20 overlapping shard files (--dump-60d).
+1000 unique slabs, 999/999 60D endpoint continuations, live ENDPOINT_60D_CHECK at slabs 0/1000 and 999/1000 (canonical deterministic slab-indexed seeds shared identically between --points and --slabs), and 19/19 full 60D shard-seam uniqueness-box inclusions = 1140/1140 coordinates verified bit-identical and mutually contained via code/replay_c99.py --seam-audit (results/seam_60d_audit.txt).
+diff -u out_r3/slabs1000_O0.txt out_r3/slabs1000_O2.txt: 0 differences.
+diff -u out_r3/slabs1000_O2.txt out_r3/slabs1000_ubsan.txt: 0 differences.
+d7efa02f32d5bc0c6e0b2f8b51908b465f0ec0dfb9b065d84348e9b4e6a9c1df  slabs1000_O0.txt (-O0)
+d7efa02f32d5bc0c6e0b2f8b51908b465f0ec0dfb9b065d84348e9b4e6a9c1df  slabs1000_O2.txt (-O2)
+d7efa02f32d5bc0c6e0b2f8b51908b465f0ec0dfb9b065d84348e9b4e6a9c1df  slabs1000_ubsan.txt (UBSan)
+473741abade47dedd3cc85fcc1ca8ce7b01e12214eb880cf0ddebcc71aaca72a  seam_60d_audit.txt
+c5bc078eef5ef2b50e44e8ae5e376a18ff5a89d5db8364793210145d56c3c640  selftest.txt
+SLABS1000_20SHARDS_60D_SEAMS_3WAY_O0_EQ_O2_EQ_UBSAN=PASS
+
+=== 5. DIRECT SINGLE-PROCESS CROSSING-WINDOW 3-WAY PARITY (-O0 == -O2 == UBSan) ===
+--slabs 1000 300 311 (11 crossing slabs + 55 mono sub-slabs + tight 3e-5 crossing splice + HF slope + E4):
+ab1c0c17f139e514627d07bb6b342734a54b208615cbe20b30c61a37e4e24859  cross_O0_300_311.txt (-O0)
+ab1c0c17f139e514627d07bb6b342734a54b208615cbe20b30c61a37e4e24859  cross_O2_300_311.txt (-O2)
+ab1c0c17f139e514627d07bb6b342734a54b208615cbe20b30c61a37e4e24859  cross_ubsan_300_311.txt (UBSan)
+CROSSING_3WAY_PARITY=PASS
