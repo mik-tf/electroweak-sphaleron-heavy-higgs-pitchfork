@@ -2,7 +2,7 @@
 title: "Certified Supercritical Pitchfork Bifurcation and Full Three-Dimensional Morse Index Transition of the Heavy-Higgs Electroweak Sphaleron"
 description: "We prove that in 3D SU(2)-Higgs theory across rho = m_H/m_W in [12.0, 12.1], the Klinkhamer-Manton sphaleron undergoes a unique, transverse, supercritical Z_2-symmetric pitchfork bifurcation at rho_* in [12.03048, 12.03051], jumping its full 3D physical Morse index from 1 to 2 and spawning lower-energy index-1 bisphalerons."
 author: "Michaël Perreault"
-date: "2026-12-27"
+date: "2026-12-28"
 format: "article"
 mainfont: "Latin Modern Roman"
 mainfontoptions: "SmallCapsFont=Latin Modern Roman Caps"
@@ -29,7 +29,7 @@ Michaël Perreault, ORCID 0009-0003-0017-7658, Independent researcher.
 
 **MSC 2020.** 35Q40 (primary); 35B32, 35P15, 65G40, 81T13 (secondary).
 
-*Version 1.0, 2026-12-27. Research paper. The text and figures are licensed under CC BY 4.0; the accompanying code is MIT-licensed.*
+*Version 1.0.1, 2026-12-28. DOI: [10.5281/zenodo.25703962](https://doi.org/10.5281/zenodo.25703962). Research paper. The text and figures are licensed under CC BY 4.0; the accompanying code is MIT-licensed.*
 
 ```{=latex}
 \newtheorem{proposition}[theorem]{Proposition}
@@ -575,7 +575,7 @@ The exact scope boundaries of Theorem \ref{thm:main} are as follows. First, the 
 
 # Code and data {#sec.code}
 
-The code and data are archived at https://github.com/mik-tf/electroweak-sphaleron-heavy-higgs-pitchfork; the archived DOI is added in version 1.0.1. The top-level `Makefile` provides the replay commands:
+The code and data are archived at https://github.com/mik-tf/electroweak-sphaleron-heavy-higgs-pitchfork (DOI: 10.5281/zenodo.25703962). The top-level `Makefile` provides the replay commands:
 
 ```text
 make c99 ubsan parity  # 3-way parity on points/sabotage/[300,311)

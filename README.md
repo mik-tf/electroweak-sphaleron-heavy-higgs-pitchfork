@@ -2,7 +2,9 @@
 
 Michaël Perreault, ORCID [0009-0003-0017-7658](https://orcid.org/0009-0003-0017-7658), Independent researcher.
 
-Version 1.0, 2026-12-27. (DOI to be added)
+Version 1.0.1, 2026-12-28. (DOI: [10.5281/zenodo.25703962](https://doi.org/10.5281/zenodo.25703962))
+
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25703962.svg)](https://doi.org/10.5281/zenodo.25703962)
 
 We prove that in static three-dimensional SU(2)-Higgs theory at zero Weinberg mixing angle, across the heavy-Higgs mass-ratio interval `rho = m_H / m_W` in `[12.0, 12.1]`, the smooth Klinkhamer-Manton hedgehog sphaleron branch exists continuously across 1000 exact rational slabs inside certified 60-dimensional shooting boxes, maintains uniform full 3D nonradial stability outside `K = 0` even and exact 6-dimensional physical symmetry kernel, undergoes a unique strictly transverse Morse index transition `1 -> 2` at `rho_* in [12.03048, 12.03051]`, and spawns via a strictly supercritical `Z_2`-symmetric pitchfork (`E_{4,total} in [0.211468, 0.439028] > 0`) a local pair of lower-energy, physical Morse-index-1 bisphalerons for `rho > rho_*`.
 
@@ -43,7 +45,7 @@ make verify-sums        # verify SHA-256 checksums in results/SHA256SUMS
 
 ## Cite as
 
-Michaël Perreault, *Certified Supercritical Pitchfork Bifurcation and Full Three-Dimensional Morse Index Transition of the Heavy-Higgs Electroweak Sphaleron*, research paper, version 1.0, 2026. See `CITATION.cff`.
+Michaël Perreault, *Certified Supercritical Pitchfork Bifurcation and Full Three-Dimensional Morse Index Transition of the Heavy-Higgs Electroweak Sphaleron*, research paper, version 1.0.1, 2026. See `CITATION.cff`.
 
 ## Licenses
 

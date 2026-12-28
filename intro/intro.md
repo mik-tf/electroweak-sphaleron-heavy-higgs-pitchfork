@@ -2,7 +2,7 @@
 title: "When a mountain pass splits in two: the heavy-Higgs electroweak sphaleron pitchfork"
 description: "A plain-language introduction to the certified supercritical pitchfork bifurcation of the heavy-Higgs electroweak sphaleron: how making the Higgs boson twelve times heavier than the W boson destabilizes the classic mountain pass at m_H / m_W near 12.0305 and splits it into a symmetric pair of lower-energy bisphalerons."
 author: "Michaël Perreault"
-date: "2026-12-27"
+date: "2026-12-28"
 format: "article"
 mainfont: "Latin Modern Roman"
 mainfontoptions: "SmallCapsFont=Latin Modern Roman Caps"
@@ -27,7 +27,7 @@ header_title: "When a mountain pass splits in two"
 
 **MSC 2020.** 35Q40 (primary); 35B32, 35P15, 65G40, 81T13 (secondary).
 
-*Version 1.0, 2026-12-27. This text is licensed under CC BY 4.0.*
+*Version 1.0.1, 2026-12-28. DOI: [10.5281/zenodo.25703962](https://doi.org/10.5281/zenodo.25703962). This text is licensed under CC BY 4.0.*
 
 # A mountain pass that buckles sideways {#sec.buckle}
 
